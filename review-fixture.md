@@ -1,3 +1,3 @@
-# Agent review fixture
+# Loop admin review fixture
 
-Synthetic content for safe read-only review and test execution demos.
+Synthetic restaurant operations content for safe read-only review and test execution demos.
